@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Benim Başlangıç Sayfam</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway:200,400">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+</head>
+<body>
+
+    <div class="app-container">
+        <div id="weather-widget" class="weather-widget">
+            <div class="weather-loading">Yükleniyor...</div>
+        </div>
+
+        <div id="logo">
+            <h1 id="welcome-string">Hoşgeldin</h1>
+            <h2>Konfor alanına tekrardan hoşgeldin</h2>
+        </div>
+
+        <div class="search-container">
+            <input 
+                type="text" 
+                id="search-input" 
+                class="search-input"
+                placeholder="Google'da ara... (veya / tuşuna bas)" 
+                autocomplete="off"
+            >
+        </div>
+
+        <div id="content"></div>
+
+        <div id="credits">
+            <a href="https://keremuysal.com">KeremUysal.com</a> ürünüdür.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

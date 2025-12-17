@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Benim Başlangıç Sayfam",
+  "version": "1.0",
+  "description": "yeni sekme sayfası.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Extension"
+  },
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  }
+}
